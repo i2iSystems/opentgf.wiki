@@ -1,1 +1,0 @@
-TGF_CONFIG tablosundaki INSC_ID sütunundaki değer ile, TGF_INPUT tablosundaki data'ları bölüyoruz. Örneğin; TGF_CONFIG tablosunda tps için value 5 ve INSC_ID değeri olarak 1 girilmişse, TGF_INPUT tablosundan maksimum 5 data çekilir. tps için value 5 ve INSC_ID değeri olarak 2 girilmişse, TGF_INPUT tablosundan 5. data'dan sonraki maksimum 5 data çekilir.
