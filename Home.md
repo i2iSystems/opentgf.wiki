@@ -30,21 +30,21 @@
 * **traffic.slot.length.in.millis**=20
 
 # Table Contents
-### In table TGF_CONFIG;
+### TGF_CONFIG;
 > TGF_CONFIG is the table used to configure traffic details of diameter session
 * **tps**: Transaction Per Second
 * **thread_cnt**: TGF Thread count value in number
 * **update_cnt**: Update count of the session, total ccr count for a single session is found by adding "2" to this value
 * **load_time**: TGF Load Time value in number, describes the length of the load test in MINUTES
 
-### In table TGF_INPUT
+### TGF_INPUT
 > TGF_INPUT is the table used to define subscription resources of diameter messages
 * **SERVEDPARTY_IMSI** IMSI resource key of Served party
 * **SERVEDPARTY_MSISDN** MSISDN resource key of Served party
 * **OTHERPARTY_MSISDN** IMSI resource key of Other party
 * **SERVINGHOST_ADDRESS** MSISDN resource key of Other party
 
-### In table TGF_SESSN;
+### TGF_SESSN;
 > TGF_SESSN is the table used to print the statistics of specified session
 * **SESSN_ID** is TGF Test Session Id
 * **INST_ID** is TGF Instance Id
@@ -68,7 +68,7 @@
 * **CFG_UPDATE_CNT** is Update request count
 * **CFG_THREAD_CNT** is Parallel Thread Count
 
-### In table TGF_SESSN_DETL
+### TGF_SESSN_DTL
 > TGF_SESSN_DETL is the table used to print the detail of statistics of specified session
 * **SESSN_ID** is TGF Test Session Id
 * **DMTR_SESSN_ID** is Diameter Session Id
