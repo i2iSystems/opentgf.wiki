@@ -37,9 +37,6 @@
 * **update_cnt**: Update count of the session, total ccr count for a single session is found by adding "2" to this value
 * **load_time**: TGF Load Time value in number, describes the length of the load test in MINUTES
 
-TGF_CONFIG tablosundaki INSC_ID sütunundaki değer ile, TGF_INPUT tablosundaki data'ları bölüyoruz.
-Örneğin; TGF_CONFIG tablosunda tps için value 5 ve INSC_ID değeri olarak 1 girilmişse, TGF_INPUT tablosundan maksimum 5 data çekilir. tps için value 5 ve INSC_ID değeri olarak 2 girilmişse, TGF_INPUT tablosundan 5. data'dan sonraki maksimum 5 data çekilir.
-
 ### In table TGF_INPUT
 > TGF_INPUT is the table used to define subscription resources of diameter messages
 * **SERVEDPARTY_IMSI** IMSI resource key of Served party
