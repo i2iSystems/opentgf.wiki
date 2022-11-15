@@ -21,7 +21,8 @@
 * warmUpCustomerCount = 10        // tgf'in warmup yapmak için kullandığı abone sayısı
 * statsExportPeriodInSeconds = 1 // stat'ların basılma aralıkları
 * msccLookUpEnabled = false
-* traffic.function.wave.length=0 //canlı ortamlardaki network dalgalanmasını simule etmek için kullanılan formülün parametreleri
+> canlı ortamlardaki network dalgalanmasını simule etmek için kullanılan formülün parametreleri
+* traffic.function.wave.length=0
 * traffic.function.wave.amplitude=0
 * traffic.slot.length.in.millis=20
 
