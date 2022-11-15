@@ -1,4 +1,5 @@
 # OPENTGF Config Content
+> This parameters used to create diameter avp sets
 * **originHost** = "diameterclientsite179"
 * **originRealm** = "nmr.com"
 * **destinationHost** = "ocs01"
@@ -14,14 +15,16 @@
 * **sgsnAddress** = 28202
 * **useSipFormattedNumbers** = false
 * **addSubscriptionImsi** = true
-* **persisterThreadCount** = 1        // sqlite insert thread count
-* **persisterBatchSize** = 50         // sqlite batch insert count
-* **persisterSuccessFilter** = false  //
-* **warmUpDurationInSeconds** = 0     // warmup yapılma süresi
-* **warmUpCustomerCount** = 10        // tgf'in warmup yapmak için kullandığı abone sayısı
-* **statsExportPeriodInSeconds** = 1 // stat'ların basılma aralıkları
+
+* **persisterThreadCount** = 1        // persistent thread count
+* **persisterBatchSize** = 50         // persistent batch size
+* **persisterSuccessFilter** = false  
+* **warmUpDurationInSeconds** = 0     // Value in number, describes the length of the Warmup duration in SECOND
+* **warmUpCustomerCount** = 10        // number of subcsription count required to warmup
+* **statsExportPeriodInSeconds** = 1  // print the interval of stats
 * **msccLookUpEnabled** = false
-> canlı ortamlardaki network dalgalanmasını simule etmek için kullanılan formülün parametreleri
+
+> parameters used to simulate network wave
 * **traffic.function.wave.length**=0
 * **traffic.function.wave.amplitude**=0
 * **traffic.slot.length.in.millis**=20
@@ -43,7 +46,6 @@ TGF_CONFIG tablosundaki INSC_ID sütunundaki değer ile, TGF_INPUT tablosundaki 
 * **SERVEDPARTY_MSISDN** MSISDN resource key of Served party
 * **OTHERPARTY_MSISDN** IMSI resource key of Other party
 * **SERVINGHOST_ADDRESS** MSISDN resource key of Other party
-
 
 ### In table TGF_SESSN;
 > TGF_SESSN is the table used to print the statistics of specified session
