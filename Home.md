@@ -1,9 +1,9 @@
 # OPENTGF Config Content
 > This parameters used to create diameter avp sets
 * **originHost** = "diameterclientsite179"
-* **originRealm** = "nmr.com"
-* **destinationHost** = "ocs01"
-* **destinationRealm** = "nmr.com"
+* **originRealm** = "i2i-systems.com"
+* **destinationHost** = "i2i-systems"
+* **destinationRealm** = "i2i-systems.com"
 * **voiceServiceContextId** = "32260@3gpp.org"
 * **smsServiceContextId** = "32274@3gpp.org"
 * **dataServiceContextId** = "32251@3gpp.org"
@@ -18,7 +18,7 @@
 
 * **persisterThreadCount** = 1        // persistent thread count
 * **persisterBatchSize** = 50         // persistent batch size
-* **persisterSuccessFilter** = false  
+* **persisterSuccessFilter** = false
 * **warmUpDurationInSeconds** = 0     // Value in number, describes the length of the Warmup duration in SECOND
 * **warmUpCustomerCount** = 10        // number of subcsription count required to warmup
 * **statsExportPeriodInSeconds** = 1  // print the interval of stats
@@ -69,7 +69,7 @@
 * **CFG_THREAD_CNT** is Parallel Thread Count
 
 ### TGF_SESSN_DTL
-> TGF_SESSN_DETL is the table used to print the detail of statistics of specified session
+> TGF_SESSN_DTL is the table used to print the detail of statistics of specified session
 * **SESSN_ID** is TGF Test Session Id
 * **DMTR_SESSN_ID** is Diameter Session Id
 * **IMSI** is IMSI
