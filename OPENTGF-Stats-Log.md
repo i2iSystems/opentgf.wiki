@@ -1,3 +1,5 @@
+## Below is a screenshot of a sample statistics log, and explanations of the relevant lines are added at the bottom.
+
 ![image](https://user-images.githubusercontent.com/10669399/207268131-8dd337d4-a795-4a7f-a8f0-8ecdeef53e0d.png)
 
 * 2022-11-22 15:13:09,139 61697 AVRG - CCR             3.74 CCA            3.74
